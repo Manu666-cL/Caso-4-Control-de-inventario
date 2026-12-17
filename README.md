@@ -1,4 +1,5 @@
-# Mi-repositorio
+# Control de Inventario
+
 Manuel de jesus ortiz flores 2026-0673
 
 # Control de Inventario - Almacén La Económica
